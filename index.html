@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temuulen Tuvshinbold</title>
+
+<style>
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0a0a0f;
+  color: white;
+}
+
+/* SECTIONS */
+section {
+  padding: 80px 10%;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.tagline {
+  margin-top: 20px;
+  color: #aaa;
+  max-width: 600px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.buttons a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: white;
+  border: 1px solid #555;
+  padding: 10px 20px;
+  transition: 0.3s;
+}
+
+.buttons a:hover {
+  background: white;
+  color: black;
+}
+
+/* PILLARS */
+.pillars {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  background: rgba(255,255,255,0.05);
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 20px rgba(100,100,255,0.2);
+}
+
+/* PROJECTS */
+.projects h2 {
+  margin-bottom: 20px;
+}
+
+.project-card {
+  margin-top: 20px;
+  padding: 20px;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+  border-color: #66aaff;
+  box-shadow: 0 0 15px rgba(100,100,255,0.3);
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #66aaff;
+  text-decoration: none;
+}
+
+/* ABOUT */
+.about p {
+  max-width: 600px;
+  color: #bbb;
+}
+
+/* VISION */
+.vision p {
+  max-width: 600px;
+  color: #bbb;
+}
+
+/* CONTACT */
+.contact a {
+  color: #66aaff;
+}
+
+/* FADE-IN ANIMATION */
+.fade {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.8s ease;
+}
+
+.fade.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero fade">
+  <h1>Temuulen Tuvshinbold</h1>
+  <p class="tagline">
+    Building systems at the intersection of technology, strategy, and society.
+  </p>
+
+  <div class="buttons">
+    <a href="#projects">View Projects</a>
+    <a href="#about">About Me</a>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="pillars fade">
+  <div class="card">
+    <h2>⚙️ Systems</h2>
+    <p>I build tools and digital environments.</p>
+  </div>
+
+  <div class="card">
+    <h2>🧠 Strategy</h2>
+    <p>I think in systems and long-term impact.</p>
+  </div>
+
+  <div class="card">
+    <h2>🌍 Impact</h2>
+    <p>I aim to shape real-world change.</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="projects fade">
+  <h2>Projects</h2>
+
+  <div class="project-card">
+    <h3>CipherStream</h3>
+    <p>Interactive cryptography playground</p>
+    <a href="https://temuulendgc.github.io/cipherstream/" target="_blank">Open</a>
+  </div>
+
+  <div class="project-card">
+    <h3>Avalon</h3>
+    <p>Interactive story system</p>
+    <a href="https://temuulendgc.github.io/avalon/" target="_blank">Open</a>
+  </div>
+
+  <div class="project-card">
+    <h3>DotMatrix</h3>
+    <p>Visual logic playground</p>
+    <a href="https://temuulendgc.github.io/Dotmatrix/" target="_blank">Open</a>
+  </div>
+
+  <div class="project-card">
+    <h3>MissionControl</h3>
+    <p>System control simulation</p>
+    <a href="https://temuulendgc.github.io/MissionControl/" target="_blank">Open</a>
+  </div>
+</section>
+
+<!-- HOW I THINK -->
+<section id="about" class="about fade">
+  <h2>How I Think</h2>
+  <p>
+    I approach problems as systems. Every project I build is not just a tool —
+    it’s a model of how something works. I focus on structure, clarity, and long-term impact.
+  </p>
+</section>
+
+<!-- VISION -->
+<section class="vision fade">
+  <h2>Vision</h2>
+  <p>
+    My goal is to build systems that improve how societies function — starting with technology,
+    and eventually through leadership.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact fade">
+  <h2>Contact</h2>
+  <p>Email: your@email.com</p>
+  <p><a href="https://github.com/TemuulenDGC" target="_blank">GitHub</a></p>
+</section>
+
+<script>
+// FADE-IN ON SCROLL
+const elements = document.querySelectorAll('.fade');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+});
+
+elements.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
